@@ -1,0 +1,12 @@
+{
+  "name": "hello-api",
+  "version": "1.0.0",
+  "description": "My first service made with LaunchPad",
+  "private": true,
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}
