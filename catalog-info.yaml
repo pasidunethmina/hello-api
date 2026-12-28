@@ -7,6 +7,9 @@ metadata:
   annotations:
     # Which GitHub repo this service belongs to.
     github.com/project-slug: pasidunethmina/hello-api
+    # How the portal finds this service in Kubernetes.
+    backstage.io/kubernetes-namespace: default
+    backstage.io/kubernetes-label-selector: app=hello-api
   links:
     - url: https://github.com/pasidunethmina/hello-api/actions
       title: Pipeline runs
