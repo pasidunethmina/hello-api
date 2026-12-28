@@ -24,7 +24,7 @@ spec:
         - name: app
           # The image to run. The first pipeline run replaces "latest" with an exact commit.
           # The pipeline updates this line, so don't edit it by hand.
-          image: ghcr.io/pasidunethmina/hello-api:2952ab775a42c7b21519669f4a48ec5ecab986df
+          image: ghcr.io/pasidunethmina/hello-api:a39516adb0df4d4c1055640b7398a1d7156823f6
           ports:
             - name: http
               containerPort: 8080
